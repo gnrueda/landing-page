@@ -2,7 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     font-family: 'Roboto', sans-serif;
-    outline: 1px solid red;
+    /* outline: 1px solid red; */
 }
 
 .top {
@@ -88,7 +88,7 @@ button {
     padding-left: 20px;
 }
 
-h2 {
+.info h2 {
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
@@ -108,10 +108,6 @@ h2 {
     width: 200px;
     text-align: center;
     font-size: 18px;
-}
-
-.card p {
-    font-weight: 200;
 }
 
 .card-image {
@@ -144,4 +140,45 @@ blockquote {
     font-size: 24px;
     font-weight: bold;
     text-align: right;
+}
+
+.call-to-action {
+    padding: 100px 20px;
+}
+
+.call-container {
+    background-color: #3882F6;
+    color: white;
+    border-radius: 8px;
+    max-width: 1024px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 120px;
+}
+
+.call-container button {
+    border: 2px solid white;
+    margin-top: 0px;
+    align-items: center;
+}
+
+.call-text h2 {
+    font-size: 24px;
+}
+
+.call-text p {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+footer {
+    background-color: #1F2937;
+    padding: 30px 20px;
+}
+
+.copy-container {
+    color: white;
+    font-weight: 300;
+    text-align: center;
 }
