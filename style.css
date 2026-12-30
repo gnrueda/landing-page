@@ -80,3 +80,43 @@ button {
     height: auto;
     /* mantiene la proporción */
 }
+
+.info {
+    padding-top: 50px;
+    padding-right: 20px;
+    padding-bottom: 120px;
+    padding-left: 20px;
+}
+
+h2 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 200px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.card p {
+    font-weight: 200;
+}
+
+.card-image {
+    margin-bottom: 10px;
+    height: 200px;
+    border: 4px solid #3882F6;
+    border-radius: 20px;
+}
